@@ -19,7 +19,7 @@ const geistMono = Geist_Mono({
 const SITE_URL = 'https://ai-test.aze-ai.az';
 
 export const metadata: Metadata = {
-  title: 'AN - Pulsuz Psixi Sağlamlıq Qiymətləndirmə Vasitələri | Peşəkar Psixoloji Şkalalar',
+  title: 'Pulsuz Psixi Sağlamlıq Qiymətləndirmə Vasitələri | Peşəkar Psixoloji Şkalalar',
   description: 'Pulsuz, peşəkar psixi sağlamlıq qiymətləndirmə platforması. Depressiya şkalaları (PHQ-9, BDI-II, SDS), narahatlıq şkalaları (GAD-7, DASS-21), OKB şkalası (Y-BOCS), yuxu şkalası (ISI), stress şkalası (PSS-10) və psixoloji simptom şkalası (SCL-90) daxildir.',
   keywords: [
     'psixi sağlamlıq', 'depressiya şkalası', 'narahatlıq şkalası', 'psixoloji qiymətləndirmə',
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'AN - Pulsuz Psixi Sağlamlıq Qiymətləndirmə Vasitələri',
+    title: 'Pulsuz Psixi Sağlamlıq Qiymətləndirmə Vasitələri',
     description: 'Peşəkar psixoloji qiymətləndirmə platforması. Pulsuz depressiya, narahatlıq, OKB və stress testləri. Nəticələri dərhal alın.',
     url: SITE_URL,
     siteName: 'SECURITY GROUP',
@@ -61,17 +61,17 @@ export const metadata: Metadata = {
         url: '/apple-icon.png',
         width: 180,
         height: 180,
-        alt: 'AN - Pulsuz Psixi Sağlamlıq Qiymətləndirmə Platforması',
+        alt: 'Pulsuz Psixi Sağlamlıq Qiymətləndirmə Platforması',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'AN - Pulsuz Psixi Sağlamlıq Qiymətləndirmə Vasitələri',
+    title: 'Pulsuz Psixi Sağlamlıq Qiymətləndirmə Vasitələri',
     description: 'Peşəkar psixoloji şkalalar | Dərhal nəticələr | Tamamilə pulsuz — indi başlayın!',
     images: {
       url: '/apple-icon.png',
-      alt: 'AN - Pulsuz Psixi Sağlamlıq Qiymətləndirmə Platforması',
+      alt: 'Pulsuz Psixi Sağlamlıq Qiymətləndirmə Platforması',
     },
   },
   robots: {
