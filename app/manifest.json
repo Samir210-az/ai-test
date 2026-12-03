@@ -1,7 +1,7 @@
 {
   "name": "AI TEST",
   "short_name": "AI TEST",
-  "description": "AN Psixoloji Dəstək və Reabilitasiya Mərkəzinin pulsuz psixoloji qiymətləndirmə platforması",
+  "description": "Pulsuz psixoloji qiymətləndirmə platforması",
   "icons": [
     {
       "src": "/api/pwa/app/icon?size=192&v=3",

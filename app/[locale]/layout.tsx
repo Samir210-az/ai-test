@@ -28,11 +28,11 @@ export const metadata: Metadata = {
     'depressiya skrininqi', 'narahatlıq skrininqi', 'OKB qiymətləndirməsi', 'yuxu keyfiyyəti', 'stress testi',
     'психическое здоровье', 'психологические шкалы', 'тест на депрессию', 'тест на тревожность'
   ].join(', '),
-  authors: [{ name: 'AN' }],
-  creator: 'AN',
+  authors: [{ name: 'SECURITY GROUP' }],
+  creator: 'SECURITY GROUP',
   appleWebApp: { capable: true, title: 'AI TEST' },
   icons: { apple: [{ url: '/api/pwa/app/icon?size=180&v=3', sizes: '180x180', type: 'image/png' }] },
-  publisher: 'AN',
+  publisher: 'SECURITY GROUP',
   formatDetection: {
     email: false,
     address: false,
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     title: 'AN - Pulsuz Psixi Sağlamlıq Qiymətləndirmə Vasitələri',
     description: 'Peşəkar psixoloji qiymətləndirmə platforması. Pulsuz depressiya, narahatlıq, OKB və stress testləri. Nəticələri dərhal alın.',
     url: SITE_URL,
-    siteName: 'AN',
+    siteName: 'SECURITY GROUP',
     locale: 'az_AZ',
     type: 'website',
     images: [
@@ -103,7 +103,7 @@ export default async function RootLayout({
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    name: 'AN',
+    name: 'SECURITY GROUP',
     description: 'Pulsuz, peşəkar psixi sağlamlıq qiymətləndirmə platforması',
     url: SITE_URL,
     potentialAction: {
@@ -113,7 +113,7 @@ export default async function RootLayout({
     },
     publisher: {
       '@type': 'Organization',
-      name: 'AN',
+      name: 'SECURITY GROUP',
       url: SITE_URL,
       logo: {
         '@type': 'ImageObject',

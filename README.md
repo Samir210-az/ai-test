@@ -1,10 +1,10 @@
-# AI-Test (AN Psixoloji Dəstək və Reabilitasiya Mərkəzi)
+# AI-Test (SECURITY GROUP)
 
 Psixoloji özünüqiymətləndirmə platforması — Azərbaycan və Rus dillərində.
 
 ## Haqqında
 
-Bu layihə [lx-scale](https://github.com/lxdao-official/lx-scale) açıq mənbə layihəsinin arxitekturası əsasında qurulub, bütün klinik anketlər Azərbaycan və Rus dillərinə tərcümə edilib və AN Psixoloji Dəstək və Reabilitasiya Mərkəzi üçün fərdiləşdirilib.
+Bu layihə [lx-scale](https://github.com/lxdao-official/lx-scale) açıq mənbə layihəsinin arxitekturası əsasında qurulub, bütün klinik anketlər Azərbaycan və Rus dillərinə tərcümə edilib və SECURITY GROUP üçün fərdiləşdirilib.
 
 **Canlı sayt:** https://ai-test-az.vercel.app
 

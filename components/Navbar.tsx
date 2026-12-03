@@ -64,7 +64,7 @@ export function Navbar() {
           >
             <Image
               src="/brand/an-logo.png"
-              alt="AN Psixoloji Dəstək və Reabilitasiya Mərkəzi"
+              alt="Logo"
               width={36}
               height={27}
               className="h-9 w-auto"

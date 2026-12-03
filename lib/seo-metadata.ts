@@ -95,7 +95,7 @@ export function generateQuestionnaireStructuredData(
     },
     provider: {
       "@type": "Organization",
-      name: "AN",
+      name: "SECURITY GROUP",
       url: SITE_URL,
       description: isRu
         ? "Бесплатная авторитетная платформа оценки психического здоровья с ИИ, предоставляющая профессиональные клинические шкалы и интеллектуальный анализ"
@@ -103,7 +103,7 @@ export function generateQuestionnaireStructuredData(
     },
     isPartOf: {
       "@type": "WebSite",
-      name: "AN",
+      name: "SECURITY GROUP",
       url: SITE_URL,
       description: isRu
         ? "Авторитетная бесплатная платформа оценки психического здоровья с ИИ, международные стандартные шкалы + интеллектуальный анализ, клиническая точность"
